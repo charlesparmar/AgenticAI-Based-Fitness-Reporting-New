@@ -1,5 +1,8 @@
 # Environment variables
 .env
+.env.backup
+.env.bak
+env.example
 
 # Gmail API credentials
 credentials.json
